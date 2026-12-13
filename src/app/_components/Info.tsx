@@ -24,7 +24,7 @@ export default async function Info() {
           align={{ initial: "start", sm: "center" }}
           gap="5"
         >
-          <InfoAvatar info={info} />
+          <InfoAvatar info={info} avatarProps={{ style: { alignSelf: 'flex-start' } }}/>
           <Flex direction="column" gap="2" flexGrow="1">
             <Heading size="7">
               {info.fullName}
