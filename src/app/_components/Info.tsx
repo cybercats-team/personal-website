@@ -44,6 +44,9 @@ export default async function Info() {
                 {info.extra}
               </Badge>
             </Flex>
+            <Text color="gray" size="2">
+              {info.about}
+            </Text>
             <Separator size="4" my="2" />
             <Flex gap="3" wrap="wrap">
               <InfoContacts contacts={info.contacts} />

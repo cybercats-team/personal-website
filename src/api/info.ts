@@ -30,6 +30,7 @@ export type Info = {
   location: string;
   extra: string;
   contacts: InfoContact[];
+  about: string;
 }
 
 const infoApi = createApi<Info>('info');
